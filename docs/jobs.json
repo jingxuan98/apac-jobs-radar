@@ -352,22 +352,6 @@
   "is_new": false
  },
  {
-  "id": "datadog|seniorsecuritysalesengineer",
-  "title": "Senior Security Sales Engineer",
-  "company": "Datadog",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer-1",
-  "posted": "Fri, 27 Nov 2026 06:01:49 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "solutions",
-  "level": "senior",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 85,
-  "is_new": true
- },
- {
   "id": "datadog|seniorsalesengineermajorswest",
   "title": "Senior Sales Engineer - Majors (West)",
   "company": "Datadog",
@@ -381,7 +365,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 85,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "datadog|seniorsalesengineermajorscentral",
@@ -422,6 +406,22 @@
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts",
   "posted": "Tue, 24 Nov 2026 18:31:42 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "solutions",
+  "level": "senior",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 85,
+  "is_new": false
+ },
+ {
+  "id": "datadog|seniorsecuritysalesengineer",
+  "title": "Senior Security Sales Engineer",
+  "company": "Datadog",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer-1",
+  "posted": "Fri, 27 Nov 2026 06:01:49 +0000",
   "source": "weworkremotely",
   "role_bucket": "solutions",
   "level": "senior",
@@ -749,7 +749,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 80,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "datadog|regionalmanagersalesengineeringkeyaccoun",
@@ -1165,7 +1165,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 80,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "ritual|smartcontractengineer",
@@ -1517,7 +1517,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 76,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "databricks|solutionsarchitectlakebase",
@@ -1629,7 +1629,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 76,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "jfrog|solutionarchitectnewlogopresales",
@@ -1709,7 +1709,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 76,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "stripe|solutionarchitectmetronomeainative",
@@ -2237,7 +2237,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "bybit|securityseniorapplicationsecurityenginee",
@@ -2317,7 +2317,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "celonis|seniorvalueengineeraiampprocessoptimizat",
@@ -2333,14 +2333,14 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
-  "id": "circleci|seniorsupportengineer",
-  "title": "Senior Support Engineer",
+  "id": "circleci|seniorsoftwareengineerquery",
+  "title": "Senior Software Engineer, Query",
   "company": "CircleCI",
   "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/circleci-senior-support-engineer",
+  "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query",
   "posted": "Thu, 19 Nov 2026 06:01:49 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
@@ -2352,11 +2352,11 @@
   "is_new": false
  },
  {
-  "id": "circleci|seniorsoftwareengineerquery",
-  "title": "Senior Software Engineer, Query",
+  "id": "circleci|seniorsupportengineer",
+  "title": "Senior Support Engineer",
   "company": "CircleCI",
   "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query",
+  "url": "https://weworkremotely.com/remote-jobs/circleci-senior-support-engineer",
   "posted": "Thu, 19 Nov 2026 06:01:49 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
@@ -2413,7 +2413,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "discord|seniorplatformsecurityengineer",
@@ -2438,6 +2438,22 @@
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer-data-platform",
   "posted": "Sun, 22 Nov 2026 18:32:04 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
+  "level": "senior",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 75,
+  "is_new": false
+ },
+ {
+  "id": "epam systems|seniorwebapplicationsecurityengineer",
+  "title": "Senior Web Application Security Engineer",
+  "company": "EPAM Systems",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer",
+  "posted": "Thu, 05 Nov 2026 21:24:38 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
   "level": "senior",
@@ -2480,12 +2496,12 @@
   "is_new": false
  },
  {
-  "id": "epam systems|seniorwebapplicationsecurityengineer",
-  "title": "Senior Web Application Security Engineer",
-  "company": "EPAM Systems",
+  "id": "gemini|seniorsoftwareengineermoney",
+  "title": "Senior Software Engineer, Money",
+  "company": "Gemini",
   "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer",
-  "posted": "Thu, 05 Nov 2026 21:24:38 +0000",
+  "url": "https://weworkremotely.com/remote-jobs/gemini-senior-software-engineer-money",
+  "posted": "Sun, 22 Nov 2026 18:31:54 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
   "level": "senior",
@@ -2496,12 +2512,12 @@
   "is_new": false
  },
  {
-  "id": "gemini|seniorsoftwareengineermoney",
-  "title": "Senior Software Engineer, Money",
+  "id": "gemini|seniordataengineer",
+  "title": "Senior Data Engineer",
   "company": "Gemini",
   "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/gemini-senior-software-engineer-money",
-  "posted": "Sun, 22 Nov 2026 18:31:54 +0000",
+  "url": "https://weworkremotely.com/remote-jobs/gemini-senior-data-engineer",
+  "posted": "Thu, 19 Nov 2026 06:01:49 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
   "level": "senior",
@@ -2520,22 +2536,6 @@
   "posted": "Sat, 21 Nov 2026 18:32:07 +0000",
   "source": "weworkremotely",
   "role_bucket": "platform",
-  "level": "senior",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 75,
-  "is_new": false
- },
- {
-  "id": "gemini|seniordataengineer",
-  "title": "Senior Data Engineer",
-  "company": "Gemini",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/gemini-senior-data-engineer",
-  "posted": "Thu, 19 Nov 2026 06:01:49 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
   "level": "senior",
   "work_mode": "remote",
   "country": "Worldwide",
@@ -2605,7 +2605,7 @@
   "country": "Singapore",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "okx|seniorsoftwareengineertradingservices",
@@ -2861,7 +2861,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "anthropic|corporatenetworkengineer",
@@ -2877,7 +2877,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "beyondtrust|softwaredevelopmentengineer",
@@ -3165,22 +3165,6 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
- },
- {
-  "id": "gusto, inc.|sitereliabilityengineer",
-  "title": "Site Reliability Engineer",
-  "company": "Gusto, Inc.",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/gusto-inc-site-reliability-engineer",
-  "posted": "Mon, 23 Nov 2026 18:31:31 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "sre",
-  "level": "unspecified",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 70,
   "is_new": false
  },
  {
@@ -3192,6 +3176,22 @@
   "posted": "Sat, 21 Nov 2026 06:03:18 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
+  "level": "unspecified",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 70,
+  "is_new": false
+ },
+ {
+  "id": "gusto, inc.|sitereliabilityengineer",
+  "title": "Site Reliability Engineer",
+  "company": "Gusto, Inc.",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/gusto-inc-site-reliability-engineer",
+  "posted": "Mon, 23 Nov 2026 18:31:31 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "sre",
   "level": "unspecified",
   "work_mode": "remote",
   "country": "Worldwide",
@@ -3277,7 +3277,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "okx|dataengineerproductdatadevelopment",
@@ -3757,7 +3757,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "6sense|staffsecurityengineerappsec",
@@ -3773,7 +3773,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "a.team|seniorindependentaiengineerarchitect",
@@ -3805,7 +3805,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "airbnb|seniorstaffmachinelearningengineertrust",
@@ -4208,22 +4208,6 @@
   "is_new": false
  },
  {
-  "id": "circleci|staffsoftwareengineer",
-  "title": "Staff Software Engineer",
-  "company": "CircleCI",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer",
-  "posted": "Thu, 19 Nov 2026 18:31:40 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
-  "level": "staff+",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 66,
-  "is_new": false
- },
- {
   "id": "circleci|staffsoftwareengineeronprem",
   "title": "Staff Software Engineer, On-Prem",
   "company": "CircleCI",
@@ -4256,6 +4240,22 @@
   "is_new": false
  },
  {
+  "id": "circleci|staffsoftwareengineer",
+  "title": "Staff Software Engineer",
+  "company": "CircleCI",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer",
+  "posted": "Thu, 19 Nov 2026 18:31:40 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
+  "level": "staff+",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 66,
+  "is_new": false
+ },
+ {
   "id": "cribl|principalproductsecurityengineer",
   "title": "Principal Product Security Engineer",
   "company": "Cribl",
@@ -4269,7 +4269,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "discord|staffsoftwareengineersafetyprocessing",
@@ -4317,7 +4317,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "flexport|staffsecurityengineerproductsecurity",
@@ -4909,7 +4909,7 @@
   "country": "Singapore",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "okx|staffseniorstaffengineerkubernetes",
@@ -5005,7 +5005,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "pinterest|principalengineerbigdataplatform",
@@ -5101,7 +5101,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "wrike|staffsoftwareengineer",
@@ -7357,7 +7357,7 @@
   "country": "Japan",
   "apac_confidence": "medium",
   "score": 37,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "g-p|softwareengineerii",
@@ -7597,7 +7597,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 37,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "zeta|technicalsupportengineerii",
@@ -7725,7 +7725,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 32,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "cato networks|nocengineer",
