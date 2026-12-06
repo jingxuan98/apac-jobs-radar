@@ -29,7 +29,7 @@
   "country": "Singapore",
   "apac_confidence": "high",
   "score": 90,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "gitlab|customersuccessengineersingapore",
@@ -557,7 +557,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 85,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "postscript|seniorsoftwareengineerfullstackbackend",
@@ -797,7 +797,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 80,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "datadog|enterprisesalesengineernorthcentral",
@@ -909,7 +909,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 80,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "gitlab|backendengineergoprimitivesworkflowengin",
@@ -989,7 +989,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 80,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "okx|bigdataengineerweb",
@@ -1296,22 +1296,6 @@
   "is_new": false
  },
  {
-  "id": "stripe|integrationengineerchicago",
-  "title": "Integration Engineer (Chicago)",
-  "company": "Stripe",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-  "posted": "Thu, 03 Dec 2026 06:03:06 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "solutions",
-  "level": "unspecified",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 80,
-  "is_new": false
- },
- {
   "id": "stripe|backendengineerdeveloperampenduserexperi",
   "title": "Backend Engineer, Developer &amp; End-user Experience Platform",
   "company": "Stripe",
@@ -1320,6 +1304,22 @@
   "posted": "Tue, 24 Nov 2026 06:01:32 +0000",
   "source": "weworkremotely",
   "role_bucket": "backend",
+  "level": "unspecified",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 80,
+  "is_new": false
+ },
+ {
+  "id": "stripe|integrationengineerchicago",
+  "title": "Integration Engineer (Chicago)",
+  "company": "Stripe",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+  "posted": "Thu, 03 Dec 2026 06:03:06 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "solutions",
   "level": "unspecified",
   "work_mode": "remote",
   "country": "Worldwide",
@@ -2029,7 +2029,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "airbnb|seniormobilesoftwareengineerqualityengin",
@@ -2141,7 +2141,7 @@
   "country": "Singapore",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "airwallex|seniorsoftwareengineerlending",
@@ -2221,7 +2221,7 @@
   "country": "Singapore",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "airwallex|seniorsoftwareengineerlendingplatform",
@@ -2397,7 +2397,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "beyondtrust|srsoftwareengineer",
@@ -3021,7 +3021,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "pinterest|srsoftwareengineerepdads",
@@ -3037,7 +3037,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "pinterest|softwareengineeriiepdads",
@@ -3101,7 +3101,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "sezzle|seniordatabasereliabilityengineer",
@@ -3261,7 +3261,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "abnormal|enterpriseplatformengineeremea",
@@ -3373,7 +3373,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "anthropic|itsystemsengineerclientplatformengineerm",
@@ -3389,7 +3389,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "anthropic|itsystemsengineerclientplatformengineerc",
@@ -3501,7 +3501,7 @@
   "country": "Malaysia",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "bybit|cloudnativeengineer",
@@ -3725,7 +3725,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "fivetran|managersecurityengineeroperations",
@@ -4301,7 +4301,7 @@
   "country": "APAC-wide",
   "apac_confidence": "medium",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "tailscale|billingengineer",
@@ -4525,7 +4525,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "airbnb|staffsoftwareengineerpaymentsaircoverins",
@@ -5229,7 +5229,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "legion|principalsoftwareengineerdevops",
@@ -5240,6 +5240,22 @@
   "posted": "Thu, 19 Nov 2026 06:01:25 +0000",
   "source": "weworkremotely",
   "role_bucket": "platform",
+  "level": "staff+",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 66,
+  "is_new": false
+ },
+ {
+  "id": "maven clinic|staffsoftwareengineerinfrastructure",
+  "title": "Staff Software Engineer, Infrastructure",
+  "company": "Maven Clinic",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+  "posted": "Tue, 01 Dec 2026 18:33:49 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
   "level": "staff+",
   "work_mode": "remote",
   "country": "Worldwide",
@@ -5270,22 +5286,6 @@
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
   "posted": "Mon, 30 Nov 2026 18:33:31 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
-  "level": "staff+",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 66,
-  "is_new": false
- },
- {
-  "id": "maven clinic|staffsoftwareengineerinfrastructure",
-  "title": "Staff Software Engineer, Infrastructure",
-  "company": "Maven Clinic",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
-  "posted": "Tue, 01 Dec 2026 18:33:49 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
   "level": "staff+",
@@ -5949,7 +5949,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "pinterest|principalengineerbigdataplatform",
@@ -6445,7 +6445,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 48,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "gitlab|seniorsolutionsarchitectsydney",
@@ -6765,7 +6765,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 47,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "databricks|seniortechnicalsolutionsengineerplatform",
@@ -7133,7 +7133,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 42,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "databricks|forwarddeployedengineerfullstack",
@@ -9645,7 +9645,7 @@
   "country": "Hong Kong",
   "apac_confidence": "medium",
   "score": 28,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "okx|seniorstaffengineerliquidityplatformstru",
