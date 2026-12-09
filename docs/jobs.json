@@ -368,38 +368,6 @@
   "is_new": false
  },
  {
-  "id": "datadog|seniorsalesengineersocal",
-  "title": "Senior Sales Engineer - SoCal",
-  "company": "Datadog",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-socal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-  "posted": "Thu, 03 Dec 2026 18:31:18 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "solutions",
-  "level": "senior",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 85,
-  "is_new": false
- },
- {
-  "id": "datadog|seniorsecuritysalesengineer",
-  "title": "Senior Security Sales Engineer",
-  "company": "Datadog",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-  "posted": "Fri, 27 Nov 2026 06:01:49 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "solutions",
-  "level": "senior",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 85,
-  "is_new": false
- },
- {
   "id": "datadog|seniorsalesengineermajors",
   "title": "Senior Sales Engineer - Majors",
   "company": "Datadog",
@@ -413,7 +381,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 85,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "datadog|seniorsalesengineermajorswest",
@@ -470,6 +438,38 @@
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-ai-accounts?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
   "posted": "Tue, 24 Nov 2026 18:31:42 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "solutions",
+  "level": "senior",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 85,
+  "is_new": false
+ },
+ {
+  "id": "datadog|seniorsalesengineersocal",
+  "title": "Senior Sales Engineer - SoCal",
+  "company": "Datadog",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-socal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+  "posted": "Thu, 03 Dec 2026 18:31:18 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "solutions",
+  "level": "senior",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 85,
+  "is_new": false
+ },
+ {
+  "id": "datadog|seniorsecuritysalesengineer",
+  "title": "Senior Security Sales Engineer",
+  "company": "Datadog",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+  "posted": "Fri, 27 Nov 2026 06:01:49 +0000",
   "source": "weworkremotely",
   "role_bucket": "solutions",
   "level": "senior",
@@ -1245,7 +1245,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 80,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "ping identity|partnersalesengineerfrance",
@@ -2429,7 +2429,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "beyondtrust|srdevopsengineer",
@@ -2557,7 +2557,7 @@
   "country": "Malaysia",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "bybit|seniorrecommendationalgorithmengineer",
@@ -2624,11 +2624,11 @@
   "is_new": false
  },
  {
-  "id": "circleci|seniorsupportengineer",
-  "title": "Senior Support Engineer",
+  "id": "circleci|seniorsoftwareengineerquery",
+  "title": "Senior Software Engineer, Query",
   "company": "CircleCI",
   "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/circleci-senior-support-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+  "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
   "posted": "Thu, 19 Nov 2026 06:01:49 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
@@ -2640,11 +2640,11 @@
   "is_new": false
  },
  {
-  "id": "circleci|seniorsoftwareengineerquery",
-  "title": "Senior Software Engineer, Query",
+  "id": "circleci|seniorsupportengineer",
+  "title": "Senior Support Engineer",
   "company": "CircleCI",
   "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+  "url": "https://weworkremotely.com/remote-jobs/circleci-senior-support-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
   "posted": "Thu, 19 Nov 2026 06:01:49 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
@@ -2845,7 +2845,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "dropbox|seniorclientplatformengineerendpointplat",
@@ -2861,7 +2861,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "dropbox|senioratlassiancloudengineerjiraservicem",
@@ -2941,7 +2941,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "keeper security|seniorfederalplatformengineer",
@@ -3040,22 +3040,6 @@
   "is_new": false
  },
  {
-  "id": "mercury|seniordetectionandresponseengineer",
-  "title": "Senior Detection and Response Engineer",
-  "company": "Mercury",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-detection-and-response-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-  "posted": "Wed, 02 Dec 2026 06:02:00 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
-  "level": "senior",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 75,
-  "is_new": false
- },
- {
   "id": "mercury|seniorsoftwareengineersre",
   "title": "Senior Software Engineer - SRE",
   "company": "Mercury",
@@ -3069,7 +3053,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "mercury|seniorsoftwareengineerinvestments",
@@ -3085,7 +3069,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "mercury|seniorsoftwareengineeraiexperiences",
@@ -3101,7 +3085,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "mercury|seniorinfrastructureengineer",
@@ -3125,6 +3109,22 @@
   "company": "Mercury",
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+  "posted": "Wed, 02 Dec 2026 06:02:00 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
+  "level": "senior",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 75,
+  "is_new": false
+ },
+ {
+  "id": "mercury|seniordetectionandresponseengineer",
+  "title": "Senior Detection and Response Engineer",
+  "company": "Mercury",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/mercury-senior-detection-and-response-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
   "posted": "Wed, 02 Dec 2026 06:02:00 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
@@ -3325,7 +3325,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "reddit|seniormachinelearningengineeradsforecast",
@@ -3341,7 +3341,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "reddit|seniormachinelearningengineer",
@@ -3357,7 +3357,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "sezzle|seniorsoftwareengineercolombia",
@@ -3373,7 +3373,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "sezzle|seniorsoftwareengineerchile",
@@ -3389,7 +3389,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "sezzle|seniorsoftwareengineerbrazil",
@@ -3405,7 +3405,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "sezzle|seniorsoftwareengineerargentina",
@@ -3421,7 +3421,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "sezzle|seniorpaymentsengineeracquiringamppaymen",
@@ -3430,6 +3430,22 @@
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
   "posted": "Sat, 05 Dec 2026 18:31:39 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
+  "level": "senior",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 75,
+  "is_new": false
+ },
+ {
+  "id": "sezzle|seniordatabasereliabilityengineer",
+  "title": "Senior Database Reliability Engineer",
+  "company": "Sezzle",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+  "posted": "Thu, 03 Dec 2026 06:02:48 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
   "level": "senior",
@@ -3453,7 +3469,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "sezzle|seniorsecurityengineernetworkampzerotrus",
@@ -3478,22 +3494,6 @@
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-detection-response-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
   "posted": "Sun, 06 Dec 2026 06:01:31 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
-  "level": "senior",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 75,
-  "is_new": false
- },
- {
-  "id": "sezzle|seniordatabasereliabilityengineer",
-  "title": "Senior Database Reliability Engineer",
-  "company": "Sezzle",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-  "posted": "Thu, 03 Dec 2026 06:02:48 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
   "level": "senior",
@@ -3565,7 +3565,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "upstart|seniorsoftwareengineeridentity",
@@ -3581,7 +3581,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 75,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "upstart|seniorenterprisesecurityengineer",
@@ -3648,22 +3648,6 @@
   "is_new": false
  },
  {
-  "id": "abnormal|enterpriseplatformengineeremea",
-  "title": "Enterprise Platform Engineer, EMEA",
-  "company": "Abnormal",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-  "posted": "Thu, 03 Dec 2026 06:03:27 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "platform",
-  "level": "unspecified",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 70,
-  "is_new": false
- },
- {
   "id": "abnormal|machinelearningengineer",
   "title": "Machine Learning Engineer 1",
   "company": "Abnormal",
@@ -3672,6 +3656,22 @@
   "posted": "Fri, 04 Dec 2026 06:03:53 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
+  "level": "unspecified",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 70,
+  "is_new": false
+ },
+ {
+  "id": "abnormal|enterpriseplatformengineeremea",
+  "title": "Enterprise Platform Engineer, EMEA",
+  "company": "Abnormal",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+  "posted": "Thu, 03 Dec 2026 06:03:27 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "platform",
   "level": "unspecified",
   "work_mode": "remote",
   "country": "Worldwide",
@@ -3760,6 +3760,22 @@
   "is_new": false
  },
  {
+  "id": "anthropic|researchengineermachinelearningrlvelocit",
+  "title": "Research Engineer, Machine Learning (RL Velocity)",
+  "company": "Anthropic",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-machine-learning-rl-velocity?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+  "posted": "Sun, 06 Dec 2026 06:04:09 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
+  "level": "unspecified",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 70,
+  "is_new": false
+ },
+ {
   "id": "anthropic|securityengineerrfandtechnicalsurveillan",
   "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
   "company": "Anthropic",
@@ -3773,7 +3789,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "anthropic|securityengineeroffensivesecurity",
@@ -3789,7 +3805,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "anthropic|researchengineerscientistpretraining",
@@ -3894,22 +3910,6 @@
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/anthropic-corporate-network-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
   "posted": "Thu, 26 Nov 2026 18:33:07 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
-  "level": "unspecified",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 70,
-  "is_new": false
- },
- {
-  "id": "anthropic|researchengineermachinelearningrlvelocit",
-  "title": "Research Engineer, Machine Learning (RL Velocity)",
-  "company": "Anthropic",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-machine-learning-rl-velocity?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-  "posted": "Sun, 06 Dec 2026 06:04:09 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
   "level": "unspecified",
@@ -4029,7 +4029,7 @@
   "country": "Malaysia",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "bybit|securitysoftwareengineerdevsecops",
@@ -4093,7 +4093,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 70,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "descript|softwareengineerproduct",
@@ -4272,22 +4272,6 @@
   "is_new": false
  },
  {
-  "id": "gusto, inc.|sitereliabilityengineer",
-  "title": "Site Reliability Engineer",
-  "company": "Gusto, Inc.",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/gusto-inc-site-reliability-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-  "posted": "Mon, 23 Nov 2026 18:31:31 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "sre",
-  "level": "unspecified",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 70,
-  "is_new": false
- },
- {
   "id": "gusto, inc.|softwareengineerfinancialdataamppayments",
   "title": "Software Engineer, Financial Data &amp; Payments",
   "company": "Gusto, Inc.",
@@ -4296,6 +4280,22 @@
   "posted": "Sat, 21 Nov 2026 06:03:18 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
+  "level": "unspecified",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 70,
+  "is_new": false
+ },
+ {
+  "id": "gusto, inc.|sitereliabilityengineer",
+  "title": "Site Reliability Engineer",
+  "company": "Gusto, Inc.",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/gusto-inc-site-reliability-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+  "posted": "Mon, 23 Nov 2026 18:31:31 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "sre",
   "level": "unspecified",
   "work_mode": "remote",
   "country": "Worldwide",
@@ -5488,22 +5488,6 @@
   "is_new": false
  },
  {
-  "id": "circleci|staffsoftwareengineer",
-  "title": "Staff Software Engineer",
-  "company": "CircleCI",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-  "posted": "Thu, 19 Nov 2026 18:31:40 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
-  "level": "staff+",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 66,
-  "is_new": false
- },
- {
   "id": "circleci|staffsoftwareengineeronprem",
   "title": "Staff Software Engineer, On-Prem",
   "company": "CircleCI",
@@ -5525,6 +5509,22 @@
   "company": "CircleCI",
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer-delivery-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+  "posted": "Thu, 19 Nov 2026 18:31:40 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
+  "level": "staff+",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 66,
+  "is_new": false
+ },
+ {
+  "id": "circleci|staffsoftwareengineer",
+  "title": "Staff Software Engineer",
+  "company": "CircleCI",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/circleci-staff-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
   "posted": "Thu, 19 Nov 2026 18:31:40 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
@@ -5728,38 +5728,6 @@
   "is_new": false
  },
  {
-  "id": "maven clinic|staffsoftwareengineerproductsecurity",
-  "title": "Staff Software Engineer - Product Security",
-  "company": "Maven Clinic",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-  "posted": "Tue, 01 Dec 2026 18:33:55 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
-  "level": "staff+",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 66,
-  "is_new": false
- },
- {
-  "id": "maven clinic|staffsecurityengineerdetectionamprespons",
-  "title": "Staff Security Engineer, Detection &amp; Response",
-  "company": "Maven Clinic",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-  "posted": "Mon, 30 Nov 2026 18:33:26 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
-  "level": "staff+",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 66,
-  "is_new": false
- },
- {
   "id": "maven clinic|staffsoftwareengineeridentityplatform",
   "title": "Staff Software Engineer, Identity Platform",
   "company": "Maven Clinic",
@@ -5792,6 +5760,38 @@
   "is_new": false
  },
  {
+  "id": "maven clinic|staffsoftwareengineerproductsecurity",
+  "title": "Staff Software Engineer - Product Security",
+  "company": "Maven Clinic",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-product-security?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+  "posted": "Tue, 01 Dec 2026 18:33:55 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
+  "level": "staff+",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 66,
+  "is_new": false
+ },
+ {
+  "id": "maven clinic|staffsecurityengineerdetectionamprespons",
+  "title": "Staff Security Engineer, Detection &amp; Response",
+  "company": "Maven Clinic",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+  "posted": "Mon, 30 Nov 2026 18:33:26 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
+  "level": "staff+",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 66,
+  "is_new": false
+ },
+ {
   "id": "modal|solutionsarchitect",
   "title": "Solutions Architect",
   "company": "Modal",
@@ -5805,7 +5805,7 @@
   "country": "APAC-wide",
   "apac_confidence": "medium",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "okx|infrastructurestabilityarchitectseniorst",
@@ -6429,7 +6429,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "pinterest|srstaffsoftwareengineernotificationsampg",
@@ -6576,22 +6576,6 @@
   "is_new": false
  },
  {
-  "id": "twilio|principalengineercloudsecurity",
-  "title": "Principal Engineer, Cloud Security",
-  "company": "Twilio",
-  "location": "Anywhere in the World",
-  "url": "https://weworkremotely.com/remote-jobs/twilio-principal-engineer-cloud-security?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
-  "posted": "Sat, 05 Dec 2026 06:04:29 +0000",
-  "source": "weworkremotely",
-  "role_bucket": "generalist",
-  "level": "staff+",
-  "work_mode": "remote",
-  "country": "Worldwide",
-  "apac_confidence": "high",
-  "score": 66,
-  "is_new": false
- },
- {
   "id": "twilio|architectsoftwareengineering",
   "title": "Architect, Software Engineering",
   "company": "Twilio",
@@ -6605,7 +6589,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "twilio|principalmachinelearningengineerl",
@@ -6614,6 +6598,22 @@
   "location": "Anywhere in the World",
   "url": "https://weworkremotely.com/remote-jobs/twilio-principal-machine-learning-engineer-l5?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
   "posted": "Sat, 05 Dec 2026 18:32:15 +0000",
+  "source": "weworkremotely",
+  "role_bucket": "generalist",
+  "level": "staff+",
+  "work_mode": "remote",
+  "country": "Worldwide",
+  "apac_confidence": "high",
+  "score": 66,
+  "is_new": false
+ },
+ {
+  "id": "twilio|principalengineercloudsecurity",
+  "title": "Principal Engineer, Cloud Security",
+  "company": "Twilio",
+  "location": "Anywhere in the World",
+  "url": "https://weworkremotely.com/remote-jobs/twilio-principal-engineer-cloud-security?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+  "posted": "Sat, 05 Dec 2026 06:04:29 +0000",
   "source": "weworkremotely",
   "role_bucket": "generalist",
   "level": "staff+",
@@ -6685,7 +6685,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 66,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "clickhouse|seniorsoftwareengineerbackendaiml",
@@ -7261,7 +7261,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 47,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "databricks|seniormlaitechnicalsolutionsengineer",
@@ -8845,7 +8845,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 37,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "falconx|seniortradingsystemsupportengineer",
@@ -9357,7 +9357,7 @@
   "country": "Australia",
   "apac_confidence": "medium",
   "score": 32,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "gitlab|releaseengineersalesforce",
