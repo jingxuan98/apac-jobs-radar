@@ -589,7 +589,7 @@
   "country": "Worldwide",
   "apac_confidence": "high",
   "score": 85,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "maven clinic|seniorsoftwareengineerbackendengineering",
@@ -1133,7 +1133,7 @@
   "country": "Malaysia",
   "apac_confidence": "high",
   "score": 80,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "okx|deputygeneralcounselwebproducts",
@@ -1981,7 +1981,7 @@
   "country": "Singapore",
   "apac_confidence": "high",
   "score": 76,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "stripe|solutionsarchitectkoreamarket",
@@ -2045,7 +2045,7 @@
   "country": "Singapore",
   "apac_confidence": "high",
   "score": 76,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "stripe|solutionsarchitectsoutheastasia",
@@ -6429,7 +6429,7 @@
   "country": "Hong Kong",
   "apac_confidence": "medium",
   "score": 47,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "airwallex|seniorsolutionsengineercn",
@@ -6445,7 +6445,7 @@
   "country": "Remote / unspecified",
   "apac_confidence": "medium",
   "score": 47,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "clickhouse|seniortechnicalsupportengineerjapan",
@@ -6765,7 +6765,7 @@
   "country": "Australia",
   "apac_confidence": "medium",
   "score": 47,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "bitgo|backendengineereindia",
@@ -6941,7 +6941,7 @@
   "country": "Japan",
   "apac_confidence": "medium",
   "score": 42,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "decagon|enterprisesolutionsengineer",
@@ -7725,7 +7725,7 @@
   "country": "Remote / unspecified",
   "apac_confidence": "medium",
   "score": 38,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "airwallex|seniorsoftwareengineeraitooling",
@@ -7741,7 +7741,7 @@
   "country": "Australia",
   "apac_confidence": "medium",
   "score": 37,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "airwallex|seniorsoftwareengineerspend",
@@ -7853,7 +7853,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 37,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "coda|seniorinfraopsengineer",
@@ -7917,7 +7917,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 37,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "falconx|seniorsoftwareengineersecurity",
@@ -8253,7 +8253,7 @@
   "country": "Australia",
   "apac_confidence": "medium",
   "score": 32,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "animocabrands|aiengineer",
@@ -8269,7 +8269,7 @@
   "country": "Hong Kong",
   "apac_confidence": "medium",
   "score": 32,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "animocabrands|dataplatformproductanalyticsengineer",
@@ -8429,7 +8429,7 @@
   "country": "India",
   "apac_confidence": "medium",
   "score": 32,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "gitlab|threatresearchengineer",
@@ -8765,7 +8765,7 @@
   "country": "Australia",
   "apac_confidence": "medium",
   "score": 28,
-  "is_new": true
+  "is_new": false
  },
  {
   "id": "airwallex|staffsoftwareengineeraitoolinginformatio",
